@@ -1,10 +1,10 @@
 services:
   frontend:
-    image: AnUnknownUser/example-frontend
+    image: anunkownuser/example-frontend
     ports:
       - 5001:5001
 
   backend:
-    image: AnUnknownUser/example-backend
+    image: anunkownuser/example-backend
     ports:
       - 8080:8080
