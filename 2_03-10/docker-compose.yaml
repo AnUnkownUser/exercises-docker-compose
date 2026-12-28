@@ -1,10 +1,12 @@
 services:
   frontend:
-    image: YOURUSER/example-frontend
+    image: USER/example-frontend
+    build: ../example-app/frontend
     ports:
       - 5001:5001
 
   backend:
-    image: YOURUSER/example-backend
+    image: USER/example-backend
+    build: ../example-app/backend
     ports:
       - 8080:8080
